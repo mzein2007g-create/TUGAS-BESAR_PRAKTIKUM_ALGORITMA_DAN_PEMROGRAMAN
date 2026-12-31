@@ -2,12 +2,13 @@
 Tugas Besar Praktikum Algoritma dan Pemograman, membuat sistem penjualan toko hasil akhir dari seluruh materi praktikum sebelumnya menggunakan inputan pada program nya
 
 ## Materi:
--selection/seleksi
--repetation/pengulangan
--Array
--Function
--String/file (memilih salah satu)
--insertion sort - ascending
+
+- Selection/Seleksi
+- Repetition/Pengulangan
+- Array
+- Function
+- String
+- Insertion Sort - Ascending
 
 ## fitur:
 **Tampil Daftar Barang**: menampilkan nomor, nama, harga, dan stok barang.
