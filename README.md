@@ -1,13 +1,15 @@
 **Sistem penjualan toko dengan inputan**
 Tugas Besar Praktikum Algoritma dan Pemograman, membuat sistem penjualan toko hasil akhir dari seluruh materi praktikum sebelumnya menggunakan inputan pada program nya
-**Materi:**
+
+## Materi:
 -selection/seleksi
 -repetation/pengulangan
 -Array
 -Function
 -String/file (memilih salah satu)
 -insertion sort - ascending
-**fitur:**
+
+## fitur:
 **Tampil Daftar Barang**: menampilkan nomor, nama, harga, dan stok barang.
 2. **Beli Barang**: memilih barang dan jumlah beli, memeriksa stok, menghitung diskon, lalu mencetak struk. Stok otomatis berkurang selama program berjalan.
 3. **Urutkan Harga**: mengurutkan barang dari harga termurah ke termahal dengan Insertion Sort.
