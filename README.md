@@ -1,6 +1,6 @@
 **Sistem penjualan toko dengan inputan**
->>Tugas Besar Praktikum Algoritma dan Pemograman, membuat sistem penjualan toko hasil akhir dari seluruh materi praktikum sebelumnya menggunakan inputan pada program nya
-**Materi**
+Tugas Besar Praktikum Algoritma dan Pemograman, membuat sistem penjualan toko hasil akhir dari seluruh materi praktikum sebelumnya menggunakan inputan pada program nya
+**Materi:**
 -selection/seleksi
 -repetation/pengulangan
 -Array
